@@ -13,18 +13,6 @@ A modern, responsive portfolio website showcasing my projects and skills, built 
 - **Visit Timer**: Tracks time spent on the site
 
 
-## Configuration
-
-### GitHub Integration
-1. Replace `YOUR_GITHUB_USERNAME` in `js/script.js` with your GitHub username
-
-### Weather API
-1. Get a free API key from [OpenWeather](https://openweathermap.org/api)
-2. Replace `YOUR_OPENWEATHER_API_KEY` in `js/script.js` with your API key
-
-
-
-
 ## Project Structure
 
 ```
@@ -57,10 +45,6 @@ assignment-3/
 
 This project utilized AI assistance for various components. See [docs/ai-usage-report.md](docs/ai-usage-report.md) for details.
 
-## 🚀 Live Demo
-
-Check out the live demo: [Portfolio Website](https://your-username.github.io/assignment-3/)
-
 ## Deployment
 
 ### GitHub Pages
@@ -73,6 +57,5 @@ Check out the live demo: [Portfolio Website](https://your-username.github.io/ass
 
 ## Acknowledgments
 
-- [OpenWeather](https://openweathermap.org/) for the weather API
 - [GitHub](https://github.com/) for the repositories API
 - All the open-source libraries and resources used in this project
